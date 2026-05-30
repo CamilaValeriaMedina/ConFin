@@ -1,0 +1,86 @@
+.root {
+    -fx-background-color: linear-gradient(to bottom right, #190933, #0B132B);
+    -fx-font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.label {
+    -fx-text-fill: #E0E1DD;
+    -fx-font-size: 13px;
+}
+
+.label-title {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #9D4EDD;
+    -fx-padding: 0 0 10 0;
+}
+
+.text-field, .password-field, .combo-box, .date-picker, .text-area {
+    -fx-background-color: #1C1A36;
+    -fx-text-fill: #FFFFFF;
+    -fx-border-color: #5A189A;
+    -fx-border-radius: 5;
+    -fx-background-radius: 5;
+}
+
+.text-field:focused, .password-field:focused, .combo-box:focused, .date-picker:focused, .text-area:focused {
+    -fx-border-color: #4CC9F0;
+    -fx-border-width: 1.5;
+}
+
+.button {
+    -fx-background-color: linear-gradient(to right, #7209B7, #4895EF);
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 6;
+    -fx-padding: 8 16 8 16;
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-background-color: linear-gradient(to right, #B5179E, #4CC9F0);
+}
+
+.button-danger {
+    -fx-background-color: #D90429;
+}
+.button-danger:hover {
+    -fx-background-color: #EF233C;
+}
+
+/* Componentes de datos (Tablas, Listas, Texto) */
+.list-view {
+    -fx-background-color: #120C24;
+    -fx-control-inner-background: #120C24;
+    -fx-border-color: #7209B7;
+    -fx-border-radius: 6;
+}
+
+.list-cell {
+    -fx-text-fill: #E0E1DD;
+    -fx-padding: 6 10 6 10;
+}
+
+.list-cell:filled:selected {
+    -fx-background-color: #3A0CA3;
+    -fx-text-fill: #FFFFFF;
+}
+
+/* TabPane y pestañas superiores */
+.tab-pane .tab-header-area .tab-header-background {
+    -fx-background-color: #0F0822;
+}
+
+.tab {
+    -fx-background-color: #1D1438;
+    -fx-background-radius: 5 5 0 0;
+    -fx-padding: 6 14 6 14;
+}
+
+.tab:selected {
+    -fx-background-color: #7209B7;
+}
+
+.tab .tab-label {
+    -fx-text-fill: #E0E1DD;
+}
